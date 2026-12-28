@@ -10,6 +10,15 @@ I worked with five related tables, cleaned and prepared the data using Power Que
 
 This project helped me get practical experience with data modelling and understanding how to turn raw transactional data into useful business insights.
 
+
+## Dashboard Preview
+
+### 1. Sales and Customer Analysis
+![Sales and Customer Analysis](https://raw.githubusercontent.com/Kanishka68/Global-Ecommerce-Orders-Returns-Analysis/main/Sales%20and%20Customer%20Analysis.png)
+
+### 2. Product Returns Trend Analysis
+![Product Returns Trend Analysis](https://raw.githubusercontent.com/Kanishka68/Global-Ecommerce-Orders-Returns-Analysis/main/Product%20Returns%20Trend%20Analysis.png)
+
 ## Dataset
 
 The dataset contains five CSV files:
